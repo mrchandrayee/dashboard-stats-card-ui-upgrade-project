@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard Stats Card UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+<header class="hero"><h1>DASHBOARD STATS CARD<br>UI UPGRADE</h1><p>HTML | CSS | JS</p></header>
+
+<section class="section">
+  <h2 class="section-label basic-label">BASIC STATS CARD</h2>
+  <div class="basic-grid">
+    <article class="basic-card">
+      <span class="basic-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M7 5V3m10 2V3M3 10h18"/></svg></span>
+      <div><p>Total Revenue</p><strong>$24,500</strong><small>↗ 12.5% from last week</small></div>
+    </article>
+    <article class="basic-card">
+      <span class="basic-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6m0-5c3 0 5 2 5 5"/></svg></span>
+      <div><p>Total Users</p><strong>8,420</strong><small>↗ 8.2% from last week</small></div>
+    </article>
+    <article class="basic-card">
+      <span class="basic-icon"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="14" rx="2"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg></span>
+      <div><p>Total Orders</p><strong>1,240</strong><small>↗ 16.4% from last week</small></div>
+    </article>
+  </div>
+</section>
+
+<section class="section premium-section">
+  <div class="premium-heading-row">
+    <h2 class="section-label premium-label">PREMIUM STATS CARD</h2>
+    <div class="period-switch" role="group" aria-label="Select reporting period">
+      <button class="period active" data-period="7D" aria-pressed="true">7D</button>
+      <button class="period" data-period="30D" aria-pressed="false">30D</button>
+      <button class="period" data-period="90D" aria-pressed="false">90D</button>
+      <button class="period" data-period="1Y" aria-pressed="false">1Y</button>
+    </div>
+  </div>
+  <div class="premium-grid">
+    <article class="premium-stat-card" data-metric="revenue">
+      <div class="premium-card-top">
+        <span class="premium-icon revenue-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M7 5V3m10 2V3M3 10h18"/></svg></span>
+        <span class="growth-badge">↗ <b>12.5%</b></span>
+      </div>
+      <div class="premium-stat-info"><p>Total Revenue</p><h3 data-count="24500" data-currency="true">$24,500</h3></div>
+      <div class="mini-chart revenue-chart"><svg viewBox="0 0 280 42" preserveAspectRatio="none"><defs><linearGradient id="revenueFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9672df" stop-opacity=".24"/><stop offset="1" stop-color="#9672df" stop-opacity="0"/></linearGradient></defs><path class="chart-area" d="M0 31 C22 28 27 25 48 26 S78 27 96 20 S127 24 147 18 S177 20 197 13 S232 15 280 7 L280 42 L0 42Z"/><path class="chart-line" d="M0 31 C22 28 27 25 48 26 S78 27 96 20 S127 24 147 18 S177 20 197 13 S232 15 280 7"/></svg></div>
+      <div class="card-footer"><span>▥</span> vs last week</div>
+    </article>
+    <article class="premium-stat-card" data-metric="users">
+      <div class="premium-card-top">
+        <span class="premium-icon users-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6m0-5c3 0 5 2 5 5"/></svg></span>
+        <span class="growth-badge">↗ <b>8.2%</b></span>
+      </div>
+      <div class="premium-stat-info"><p>Total Users</p><h3 data-count="8420">8,420</h3></div>
+      <div class="mini-chart users-chart"><svg viewBox="0 0 280 42" preserveAspectRatio="none"><path class="chart-area" d="M0 31 C22 28 27 25 48 26 S78 27 96 20 S127 24 147 18 S177 20 197 13 S232 15 280 7 L280 42 L0 42Z"/><path class="chart-line" d="M0 31 C22 28 27 25 48 26 S78 27 96 20 S127 24 147 18 S177 20 197 13 S232 15 280 7"/></svg></div>
+      <div class="card-footer"><span>♧</span> vs last week</div>
+    </article>
+    <article class="premium-stat-card" data-metric="orders">
+      <div class="premium-card-top">
+        <span class="premium-icon orders-icon"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="14" rx="2"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg></span>
+        <span class="growth-badge">↗ <b>16.4%</b></span>
+      </div>
+      <div class="premium-stat-info"><p>Total Orders</p><h3 data-count="1240">1,240</h3></div>
+      <div class="mini-chart orders-chart"><svg viewBox="0 0 280 42" preserveAspectRatio="none"><path class="chart-area" d="M0 31 C22 28 27 25 48 26 S78 27 96 20 S127 24 147 18 S177 20 197 13 S232 15 280 7 L280 42 L0 42Z"/><path class="chart-line" d="M0 31 C22 28 27 25 48 26 S78 27 96 20 S127 24 147 18 S177 20 197 13 S232 15 280 7"/></svg></div>
+      <div class="card-footer"><span>▣</span> vs last week</div>
+    </article>
+  </div>
+  <p class="period-note" id="periodNote" aria-live="polite">Showing dashboard performance for the last 7 days</p>
+</section>
+
+<section class="code-grid" aria-label="Readable source code from video">
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>HTML</b></div><pre><code>&lt;div class="premium-stats-grid"&gt;
+  &lt;div class="premium-stat-card"&gt;
+    &lt;div class="premium-card-top"&gt;
+      &lt;div class="premium-icon revenue-icon"&gt;
+        &lt;i class="iconoir-wallet"&gt;&lt;/i&gt;
+      &lt;/div&gt;
+      &lt;span class="growth-badge"&gt;↗ 12.5%&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;div class="premium-stat-info"&gt;
+      &lt;p&gt;Total Revenue&lt;/p&gt;
+      &lt;h2 data-count="24500"
+        data-currency="true"&gt;$0&lt;/h2&gt;
+    &lt;/div&gt;
+    &lt;div class="mini-chart revenue-chart"&gt;&lt;/div&gt;
+    &lt;div class="card-footer"&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>CSS</b></div><pre><code><em>.premium-stat-card</em> {
+  background: #eeecff;
+  border-radius: 32px;
+  box-shadow: 20px 20px 40px rgba(0, 0, 0, .15),
+    inset -10px -10px 20px rgba(0, 0, 0, .12),
+    inset 10px 10px 20px rgba(255, 255, 255, .85);
+  transition: all 0.4s ease;
+}
+<em>.growth-badge</em> {
+  color: #07864f;
+  background: #e3f8ee;
+}
+<em>.filter-glider</em> {
+  background: linear-gradient(120deg, #974bfa, #6826df);
+  transition: all 0.3s ease;
+}</code></pre></div>
+<div class="code-window js-code"><div class="window-head"><i></i><i></i><i></i><b>JavaScript</b></div><pre><code>premiumCards.forEach(card =&gt; {
+  const counter = card.querySelector("[data-count]");
+  const growth = card.querySelector(".growth-badge");
+  if (!counter) return;
+  counter.dataset.count = value;
+  animateCounter(counter, value);
+  if (growth) growth.textContent = `↗ ${growthValue}%`;
+});
+updateMiniCharts(period);</code></pre></div>
+</section>
+<footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
